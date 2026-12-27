@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+<title>My AI Hub</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080d19;color:#e8efff;
+ font-family:Arial,sans-serif;padding:20px;
+}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;color:#70d9ff}
+.tag{color:#9aaac5;font-size:12px}
+h1{font-size:32px;margin:35px 0 10px}
+p{color:#aab8d0;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:25px}
+.card{
+ background:#111c30;border:1px solid #263751;
+ border-radius:15px;padding:20px;
+}
+.card h2{font-size:18px;margin-top:5px}
+.card p{font-size:13px}
+.icon{font-size:27px}
+button{
+ background:#163c5c;color:#8ce4ff;border:1px solid #32658a;
+ padding:11px 15px;border-radius:9px;cursor:pointer;
+}
+button:hover{background:#20577d}
+.status{color:#8ce4a6;font-size:12px}
+section{margin-top:35px}
+footer{margin-top:50px;border-top:1px solid #263751;padding-top:20px;color:#8292aa;font-size:12px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">✦ MY AI HUB</div>
+ <div class="tag">PERSONAL AI CONTROL CENTRE</div>
+</header>
+
+<main>
+<h1>Your AI. Your Data.<br>Your Rules.</h1>
+<p>One control centre for managing your AI connections
+and deciding how your personal information is shared.</p>
+
+<div class="grid">
+ <div class="card">
+  <div class="icon">🤖</div>
+  <h2>AI Connections</h2>
+  <p>Manage AI services you choose to connect.</p>
+  <button onclick="showMessage('AI connections module is under development.')">Explore</button>
+ </div>
+
+ <div class="card">
+  <div class="icon">🔐</div>
+  <h2>Personal Vault</h2>
+  <p>A future encrypted space for your personal information.</p>
+  <button onclick="showMessage('Personal Vault is not active yet.')">Open Vault</button>
+ </div>
+
+ <div class="card">
+  <div class="icon">🛡️</div>
+  <h2>Sharing Permissions</h2>
+  <p>Review and approve information sharing requests.</p>
+  <button onclick="showMessage('Permission management is under development.')">Manage</button>
+ </div>
+
+ <div class="card">
+  <div class="icon">📋</div>
+  <h2>Activity Log</h2>
+  <p>Track sharing activities recorded by My AI Hub.</p>
+  <button onclick="showMessage('No sharing activity has been recorded yet.')">View Log</button>
+ </div>
+</div>
+
+<section class="card">
+ <h2>🔒 Security Architecture</h2>
+ <p>Our planned security foundation includes encryption,
+ secure key management and Post-Quantum Cryptography.</p>
+ <p class="status">● Development planned — not yet implemented</p>
+</section>
+
+<section class="card">
+ <h2>Our Principles</h2>
+ <p>✓ User-controlled information sharing</p>
+ <p>✓ Explicit approval before transfers</p>
+ <p>✓ Privacy-first architecture</p>
+ <p>✓ Web and Android support planned</p>
+</section>
+</main>
+
+<footer>
+ MY AI HUB · Version 0.1 · Early Development<br>
+ Your information. Your permission. Your control.
+</footer>
+
+<script>
+function showMessage(message){
+ alert(message);
+}
+</script>
+
+</body>
+</html>
+
